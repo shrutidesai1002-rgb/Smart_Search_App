@@ -1,0 +1,1 @@
+"""Pure business logic shared by the Streamlit views."""

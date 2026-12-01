@@ -1,0 +1,51 @@
+id,word,meaning
+1,algorithm,A clear set of steps for solving a problem.
+2,array,An ordered collection of values.
+3,binary,"A system that uses two possible values, often 0 and 1."
+4,branch,A choice in a program based on a condition.
+5,cache,Fast temporary storage for recently used information.
+6,casefold,A way to compare text without caring about letter case.
+7,complexity,How an algorithm's work grows as its input grows.
+8,compare,To check how two values relate.
+9,comparison,One check between two values.
+10,contact,Saved information about a person.
+11,data,Information that a program can use.
+12,dataset,A collection of related information.
+13,dictionary,A collection of words and their explanations.
+14,divide,To split something into smaller parts.
+15,duplicate,A value that appears more than once.
+16,empty,Containing no items or information.
+17,email,An address used to send messages online.
+18,equality,The state of two values being the same.
+19,even,A whole number divisible by two.
+20,example,A sample that helps explain an idea.
+21,index,The position of an item in a list.
+22,input,Information given to a program.
+23,iterative,Repeated step by step using a loop.
+24,key,A value used to find or order information.
+25,linear,Following items one by one in a sequence.
+26,list,An ordered collection of items.
+27,loop,Code that runs repeatedly.
+28,low,The starting position of a search range.
+29,meaning,An explanation of what a word represents.
+30,median,The middle value after values are ordered.
+31,memory,Computer space used to hold information.
+32,middle,The center position of a range.
+33,normalize,To put values into a consistent form.
+34,order,The arrangement of items.
+35,output,A result produced by a program.
+36,phone,A number used to call someone.
+37,pivot,A chosen value used to divide a range.
+38,record,One complete row of related data.
+39,result,The answer returned by an operation.
+40,search,The process of looking for a target value.
+41,sort,To arrange values in a chosen order.
+42,sorted,Arranged according to a consistent order.
+43,space,The memory an algorithm needs while running.
+44,step,One part of a larger process.
+45,target,The value a search is trying to find.
+46,time,How long an operation takes to run.
+47,trace,A record of the steps an algorithm took.
+48,unsorted,Not arranged according to an order.
+49,value,One piece of information.
+50,word,A set of letters with a meaning.

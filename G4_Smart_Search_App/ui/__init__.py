@@ -1,0 +1,1 @@
+"""Shared visual helpers for G4 SearchLab."""
